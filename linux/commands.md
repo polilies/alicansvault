@@ -1,0 +1,1 @@
+how to find out the binary [[path]] of an application? command -v docker  

@@ -1,0 +1,1 @@
+AWS icinde veri kabul eden bir fonksiyon'u server olmaksizin isletmek istediginde bunun adi lamda olacaktir. Lambda Handler adinda bir belirleyici icerir ki, bu hangi dosya da hangi fonksiyonun [[Api Gateway]] tarafindan gonderilen veriyi kabul edecegini gosterir. 

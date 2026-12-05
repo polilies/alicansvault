@@ -1,0 +1,1 @@
+tahliye taahhütnamesi yapilacaksa 2 sene cikaramama ya da cikartilacaksa tahliye masraflarinin ev sahibi tarafindan karsilanmasi taahhütnameye eklenmeli.

@@ -1,0 +1,1 @@
+Görevi, podlara AWS servislerini kullanmaları için geçici süreyle IAM kimlikleri vermektir.

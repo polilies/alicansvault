@@ -1,0 +1,1 @@
+* Rancher helm chart default olarak bir ingressclassname set etmemi durumda o nedenle üzerine kurulan cluster controllerinin ingress class-name icermeyen ingress rule larini da kabul eder sekilde ayanlanmasi gerekmekte.
